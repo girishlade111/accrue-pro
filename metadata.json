@@ -1,0 +1,8 @@
+{
+  "name": "LadeStack — Girish Balaso Lade",
+  "description": "Official portfolio and browser-native product ecosystem of Girish Balaso Lade, Founder of LadeStack. Featuring GB Coder, LS PDF, MD2PDF, Bharat Land Converter, Swift Resume, and LS Image Compressor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
